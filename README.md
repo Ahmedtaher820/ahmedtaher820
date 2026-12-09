@@ -16,7 +16,7 @@ Senior Frontend Engineer | Vue.js | Nuxt.js | React.js | Next.js
 I'm a Senior Frontend Engineer with 5+ years of experience
 building modern web applications and enterprise-level systems.
 
-- 💙 Vue.js has always been my favorite framework.
+- 💙 Vue.js has always been my favorite framework With TypeScript.
 - 🚀 Experienced in Vue.js, Nuxt.js, React.js, and Next.js.
 - 🏢 Worked on nearly 10 projects across different domains.
 - 💼 Experience with ERP, CRM, SaaS platforms, dashboards,
